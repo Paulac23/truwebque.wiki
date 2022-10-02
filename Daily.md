@@ -11,7 +11,7 @@
 * Idea de mapa de sitio
 * Subir a rama main Documentación IEEE830
 
-###1/10/22
+### 1/10/22
 ** Temas Desarrollados:**
 *Analizados mapas de sitio tentativos, ya hemos definimos el mapa de sitio que usaremos como base.
 *Agregamos y aclaramos dudas/consultas sobre las historias de Usuario/Task's/Milestones.
