@@ -1,4 +1,9 @@
 ### Reunión de trabajo Grupal 10/09/22
+* Definido un Drive para uso grupal para alojar formularios, documentos, assets, etc... Referentes al proyecto grupal y el cursado del ISPC.
+* Compartimos información general de días y horarios disponibles para coordinar futuras reuniones.
+* Planteadas varias ideas para el proyecto grupal, se realizo la elección de dos para ser presentadas.
+* Coordinación general de GitHub: Creación del repositorio, designación de colaboradores, permisos, etc...
+
 
 ### Reunión de trabajo Grupal 25/09/22
 ## Tareas realizadas:
