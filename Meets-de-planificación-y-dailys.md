@@ -43,7 +43,7 @@ Actualización de estado de tareas. Resolución de dudas y modificación de algu
 
 ### Reunión de trabajo grupal 22/10/22
 ## Tareas realizadas:
-*Conversamos sobre como relacionar el tablero de trello y github.
-*Definimos tareas dentro de trello, junto a la asignacion de las mismas.
-*Definimos nuevas fechas y horarios de dailys.  
+* Conversamos sobre como relacionar el tablero de trello y github.
+* Definimos tareas dentro de trello, junto a la asignacion de las mismas.
+* Definimos nuevas fechas y horarios de dailys.  
 
