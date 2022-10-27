@@ -47,3 +47,16 @@ Actualización de estado de tareas. Resolución de dudas y modificación de algu
 * Definimos tareas dentro de trello, junto a la asignacion de las mismas.
 * Definimos nuevas fechas y horarios de dailys.  
 
+### Reunión de trabajo grupal 26/10/22
+## Tareas realizadas:
+Actualización de estado de tareas. Resolución de dudas y modificación de algunas tareas. Se hablo sobre:
+* datos de usuario
+* validacion de cuenta a traves de mail
+* formulario con js
+* limpieza de lo no utilizado con bootstrap
+* formulario de contacto entre usuarios
+* terminos y condiciones
+
+Tambien hablamos sobre como estas modificaciones afectan a la Base de Datos.
+ 
+
