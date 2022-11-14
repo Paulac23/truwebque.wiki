@@ -55,8 +55,27 @@ Actualización de estado de tareas. Resolución de dudas y modificación de algu
 * formulario con js
 * limpieza de lo no utilizado con bootstrap
 * formulario de contacto entre usuarios
-* terminos y condiciones
+* terminos y condiciones (se comenzó a redactar)
 
 Tambien hablamos sobre como estas modificaciones afectan a la Base de Datos.
+
+### Reunión de trabajo grupal 2/11/22
+## Tareas realizadas:
+Actualización de estado de tareas. Reasignación de algunas tareas ya que algunos compañeros no continuarán con el cursado.
+* CRUD de python
+* Hosting y dominio (definimos cual sería entre las opciones)
+* Continuamos viendo las opciones en el diseño: paleta de colores para aplicar en el sitio
+* Diseño del carrusel: se decidió sobre opciones de las imagenes del slider
+* Formulario JS: provincias y ciudades para registrarse
+
+### Reunión de trabajo grupal 9/11/22
+## Tareas realizadas:
+Actualización de estado de tareas y finalización de algunas.
+* Registro completo de usuarios
+* Wordpress 
+* Repo en github pages
+* Preguntas frecuentes y terminos y condiciones finalizado
+* formularios
+Se ultimaron los detalles en equipo para poder realizar la Demo del proyecto y poder subir el video el 14/11
  
 
