@@ -1,6 +1,6 @@
-###Dailys realizadas todos los días mediante grupo de Whatsapp
+### Dailys realizadas todos los días mediante grupo de Whatsapp
 
-###Meet de trabajo Grupal: Planificación 12/04/23
+### Meet de trabajo Grupal: Planificación 12/04/23
 
 Tareas realizadas: 
 * Creamos un drive para uso grupal, donde trabajamos sobre diferentes documentos y formularios referentes al Sprint 0. Así, podemos contribuir con información, de forma organizada.
@@ -9,7 +9,7 @@ Tareas realizadas:
 * Distribuimos tareas y rastreo de información e ideas para implementar.
 * Asignación del scrum master.
 
-###Meet de trabajo Grupal: Planificación 19/04/23
+### Meet de trabajo Grupal: Planificación 19/04/23
 
 Tareas realizadas:
 * Agregamos un nuevo Proyecto a nuestro repositorio
