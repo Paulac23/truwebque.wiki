@@ -21,3 +21,10 @@ Tareas pendientes:
 * Subir al proyecto, las US con tareas designadas a cada uno.
 * Corroborar el responsive de la página.
 * Ordenar carpetas.
+
+### Meet de trabajo Grupal: Planificación 26/04/23
+Tareas realizadas:
+* 
+
+Tareas pendientes:
+* 
