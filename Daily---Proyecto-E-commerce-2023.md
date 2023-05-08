@@ -24,7 +24,10 @@ Tareas pendientes:
 
 ### Meet de trabajo Grupal: Planificación 26/04/23
 Tareas realizadas:
-* 
+* Distribución de task entre todos. 
+* Resolución de dudas y pendientes.
 
-Tareas pendientes:
-* 
+### Meet de trabajo Grupal: Planificación 05/05/23
+Tareas realizadas:
+* Puesta en común de task realizadas, bloqueos y distribución de nuevas tareas que surguieron.
+*Distribución de tareas que quedaron pendientes, ya que dos compañeros no pudieron continuar con el proyecto.
