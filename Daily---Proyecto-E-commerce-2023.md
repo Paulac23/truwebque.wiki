@@ -31,3 +31,20 @@ Tareas realizadas:
 Tareas realizadas:
 * Puesta en común de task realizadas, bloqueos y distribución de nuevas tareas que surguieron.
 *Distribución de tareas que quedaron pendientes, ya que dos compañeros no pudieron continuar con el proyecto.
+
+
+### Meet de trabajo Grupal: Planificación 12/05/23
+Tareas realizadas:
+* Puesta en común de task realizadas, bloqueos
+* Se distribuyeron las tareas nuevas de este sprint
+* Revisión de algunas tareas del sprint pasado, donde concluimos que era necesario realizar algunas modificaciones.
+
+
+### Meet de trabajo Grupal: Planificación 19/05/23
+Tareas realizadas:
+* Puesta en común de las task realizadas
+* Visualizamos el trabajo de todos los compañeros y realizamos sugerencias
+* Planificación de próximo sprint
+
+
+
