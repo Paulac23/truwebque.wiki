@@ -46,5 +46,20 @@ Tareas realizadas:
 * Visualizamos el trabajo de todos los compañeros y realizamos sugerencias
 * Planificación de próximo sprint
 
+### Meet de trabajo Grupal: Planificación 25/05/23
+Tareas realizadas:
+* Puesta en común sobre Task realizadas, pendientes y con bloqueantes.
+* Coordinación con dificultades encontradas
+* Compartimos material extra para realizar el sprint
+Tareas pendientes: 
+* Actualizar documentación
+* Modificar en productos, la suscripción en front
+* Back: Definición de la Api Rest y los endpoints necesarios
 
+
+### Meet de trabajo Grupal: Planificación 2/06/23
+Tareas realizadas:
+* Compartimos los avances realizados hasta la fecha en el Sprint
+* Coordinamos para distribuir las tareas pendientes en los días restantes del Sprint
+* Dividimos algunas task que quedaron pendientes de la meet anterior.
 
