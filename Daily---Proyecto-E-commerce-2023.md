@@ -1,4 +1,5 @@
-### Dailys realizadas todos los días mediante grupo de Whatsapp
+### Dailys realizadas todos los días mediante grupo de Whatsapp:
+Para poder implementar las ceremonias necesarias en los Sprint, se decidió realizar dailys de Lunes a Viernes, mediante nuestro grupo de Whatsapp, asi podemos dar un status de como hemos trabajado en el día y compartir avances, bloqueantes, o comentarios relevantes para el Sprint. 
 
 ### Meet de trabajo Grupal: Planificación 12/04/23
 
