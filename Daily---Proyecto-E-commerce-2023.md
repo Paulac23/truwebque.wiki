@@ -64,3 +64,21 @@ Tareas realizadas:
 * Coordinamos para distribuir las tareas pendientes en los días restantes del Sprint
 * Dividimos algunas task que quedaron pendientes de la meet anterior.
 
+### Meet de trabajo Grupal: Planificación 9/06/23
+
+*Se realizo una discusión centrada en el modelo del negocio y la posibilidad de implementar cambios en el mismo.
+*Resolvimos eliminar ciertas características del proyecto en favor de otras (Por ejemplo: Eliminar los comentarios de las publicaciones y realizar investigación sobre plataformas de pagos & Modelos de suscripciones)
+
+### Meet de trabajo Grupal: Planificación 16/06/23
+*Compartimos ideas sobre la resolución de problemas comunes a la hora de ejecutar el servidor de backend, consideraciones a la hora de trabajar con observables en angular y charlamos sobre como se implementan los tokens.
+*Pruebas en vivo de la comunicación backend -> frontend
+
+### Meet de trabajo Grupal: Planificación 17/06/23
+*Resolución de issues del proyecto como grupo.
+*Lamentablemente una compañera mas ha decidido abandonar el cursado, una vez que cumplamos con nuestras tareas intentaremos absorber las restantes.
+
+### Meet de trabajo Grupal: Planificación 19/06/23
+* Reunión breve para mantenernos actualizados!
+
+### Meet de trabajo Grupal: Planificación 20/06/23
+* Reunión para grabar el demo del producto.
